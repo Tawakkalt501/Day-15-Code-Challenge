@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #0b2a6b;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header div{
+    display: flex;
+    justify-content: center;
+    color: bisque;
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.services {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    width: 250px;
+    height: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    flex: 1 1 250px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-family: sans-serif;
+}
+
+
+#card1 {
+    background-color: maroon;
+    color: white;
+}
+
+#card2 {
+    background-color: palevioletred;
+    color: white;
+}
+#card3 {
+    background-color: rgb(248, 114, 114);
+    color: white;
+}
+main {
+    background-color: antiquewhite;
+}
